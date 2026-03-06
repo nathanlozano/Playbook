@@ -1,0 +1,15 @@
+ - hosts: px-Comp-Nodes
+   become: yes
+   tasks:
+     - name: update repo
+       apt:
+         update_cache: yes
+
+     - name: upgrade
+       apt:
+         upgrade: dist
+     - name: reboot
+       reboot:
+         msg:
+         connect_timeout: 5
+         reboot_timeout: 300
