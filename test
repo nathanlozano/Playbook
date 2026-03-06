@@ -1,0 +1,9 @@
+- hosts: server
+  gather_facts: true
+
+  tasks:
+    - name: print OS info
+      ansible.builtin.debug:
+        msg:
+          - "Full Version: {{ ansible_distribution_version }}"
+          - "OS Family: {{ ansible_os_family }}"
