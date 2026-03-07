@@ -1,12 +1,22 @@
  - hosts: server
    become: yes
    tasks:
+    - name: print OS info
+      ansible.builtin.debug:
+        msg:
+          - "Full Version: {{ ansible_distribution_version }}"
+          - "OS Family: {{ ansible_os_family }}"
     - name: update and upgrade
       apt:
         update_cache: yes
         upgrade: dist
-     - name: reboot
+    - name: reboot
        reboot:
          msg:
          connect_timeout: 5
          reboot_timeout: 300
+    - name: print OS info
+      ansible.builtin.debug:
+        msg:
+          - "Full Version: {{ ansible_distribution_version }}"
+          - "OS Family: {{ ansible_os_family }}"
