@@ -1,13 +1,10 @@
- - hosts: px-Comp-Nodes
+ - hosts: px-vm
    become: yes
    tasks:
-     - name: update repo
-       apt:
-         update_cache: yes
-
-     - name: upgrade
-       apt:
-         upgrade: dist
+    - name: update and upgrade
+      apt:
+        update_cache: yes
+        upgrade: dist
      - name: reboot
        reboot:
          msg:
