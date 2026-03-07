@@ -15,8 +15,3 @@
         msg:
         connect_timeout: 5
         reboot_timeout: 300
-    - name: print OS info
-      ansible.builtin.debug:
-        msg:
-          - "Full Version: {{ ansible_distribution_version }}"
-          - "OS Family: {{ ansible_os_family }}"
