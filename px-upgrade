@@ -11,10 +11,10 @@
         update_cache: yes
         upgrade: dist
     - name: reboot
-       reboot:
-         msg:
-         connect_timeout: 5
-         reboot_timeout: 300
+      reboot:
+        msg:
+        connect_timeout: 5
+        reboot_timeout: 300
     - name: print OS info
       ansible.builtin.debug:
         msg:
