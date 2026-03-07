@@ -1,4 +1,4 @@
- - hosts: px-vm
+ - hosts: server
    become: yes
    tasks:
     - name: update and upgrade
